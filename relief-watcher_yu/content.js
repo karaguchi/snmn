@@ -14,12 +14,12 @@
     // ジュニア(B&ZAI) 15/134
     // Snow Man 31/118
     // WEST. 37/138
-    // ‼️選択中‼️ Travis Japan 38/124
+    // Travis Japan 38/124
     // SixTONES 40/127
     // King & Prince 41/129
-    // 中島健人 42/131
-const ARTIST_ID = "38";
-const EVENT_ID = "124";
+    // ‼️選択中‼️ 中島健人 42/135
+const ARTIST_ID = "42";
+const EVENT_ID = "135";
 
 // 狙う枚数
     // 入力例→"1"
@@ -29,7 +29,7 @@ const TARGET_PIECES = "1";
 
 // 狙う日程の曜日
     // 左側から優先 ["(土)","(日)","(月)","(火)","(水)","(木)","(金)"]
-const allowedDays = ["(土)","(日)","(月)","(火)","(水)","(木)","(金)"];
+const allowedDays = ["(火)","(水)","(木)","(金)"];
 
 // 狙う時間
     // この時間以外はスルー→["13:00"]
